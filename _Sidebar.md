@@ -1,8 +1,8 @@
 
 ## Table of Contents
 
-- [Introduction](#introduction)
-- [System Overview](#system-overview)
+- [Introduction](https://github.com/software-building-team/ca_doc/wiki)
+- System Overview
     - [Architecture](#architecture)
     - [Technologies used](#technologies-used)
     - [Features](#features)
