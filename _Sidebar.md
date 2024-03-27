@@ -1,5 +1,4 @@
 
-```
 ## Table of Contents
 
 - [Getting Started](getting-started.md)
@@ -7,4 +6,3 @@
 - [Contributing](contributing.md)
 - [Code of Conduct](code-of-conduct.md)
 - [License](license.md)
-```
