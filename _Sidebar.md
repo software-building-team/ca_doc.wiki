@@ -15,6 +15,7 @@
     - Troubleshooting
 - Technical Documentation
     - [Code structure and organization](https://github.com/software-building-team/ca_doc/wiki/Code-structure-and-organization)
+    - Branching strategy
     - APIs and interfaces
     - Data models
 - Maintenance and Support
