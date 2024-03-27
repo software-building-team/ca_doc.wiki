@@ -9,6 +9,7 @@ _The image has been taken from [this Medium article](https://medium.com/@codemax
 **Note:** Please read the Medium article for a more detailed explanation of MVVM + Clean architecture with flutter.
 
 This is an example of VSCode explorer showing the file structure for the _create establishment_ feature:
-<img width="628" alt="Screenshot 2024-03-27 at 10 22 28 AM" src="https://github.com/software-building-team/ca_doc/assets/9995444/7d09f4a8-afcd-43e0-8f5a-bfa99aa0ce4b">
+
+<img width="626" alt="Screenshot 2024-03-27 at 10 24 08 AM" src="https://github.com/software-building-team/ca_doc/assets/9995444/81e80b52-758b-415b-8acd-2a3c67785fea">
 
 
