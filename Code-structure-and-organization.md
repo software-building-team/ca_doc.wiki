@@ -6,8 +6,9 @@ This image is a representation of the architecture used in the CA project:
 
 _The image has been taken from [this Medium article](https://medium.com/@codemax120/flutter-clean-architecture-mvvm-f8802e3df564)_
 
-**Note:** For a more detailed explanation of MVVM + Clean architecture with flutter, please read the Medium article.
+**Note:** Please read the Medium article for a more detailed explanation of MVVM + Clean architecture with flutter.
 
 This is an example of VSCode explorer showing the file structure for the _create establishment_ feature:
-<img width="624" alt="Screenshot 2024-03-27 at 10 10 16 AM" src="https://github.com/software-building-team/ca_doc/assets/9995444/e58eab2e-db99-438a-939e-d9dd7381fca7">
+<img width="628" alt="Screenshot 2024-03-27 at 10 22 28 AM" src="https://github.com/software-building-team/ca_doc/assets/9995444/7d09f4a8-afcd-43e0-8f5a-bfa99aa0ce4b">
+
 
